@@ -140,6 +140,7 @@ func (a *AgeDir) readRecipient() (*age.X25519Recipient, error) {
 	if err != nil {
 		return nil, err
 	}
+	//lint:ignore SA1019 the age-dir format holds X25519 keys
 	r, err := age.ParseX25519Recipient(strings.TrimSpace(string(b)))
 	if err != nil {
 		return nil, fmt.Errorf("vault %s: %s does not hold an age recipient", a.name, a.recipientPath)
@@ -291,6 +292,7 @@ func (a *AgeDir) Init(ctx context.Context, _ InitOptions) error {
 		return fmt.Errorf("use a passphrase of at least %d characters", MinPassphraseLength)
 	}
 	redact.Register(pass)
+	//lint:ignore SA1019 the age-dir format holds X25519 keys
 	id, err := age.GenerateX25519Identity()
 	if err != nil {
 		return err

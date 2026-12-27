@@ -27,6 +27,7 @@ func RequireSops(t *testing.T) {
 // file and its recipient.
 func AgeKeyFile(t *testing.T, dir string) (path, recipient string) {
 	t.Helper()
+	//lint:ignore SA1019 sops and the age-dir format take X25519 keys
 	id, err := age.GenerateX25519Identity()
 	if err != nil {
 		t.Fatal(err)

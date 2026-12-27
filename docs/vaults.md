@@ -55,10 +55,10 @@ vaults:
   - `op://vault/item/field`: read from 1Password, through the same connection a sync uses, so a sync still needs one approval.
   - `command:<shell command>`: the command's standard output, without the trailing newline.
   - `prompt`: asked on the terminal.
-- `tandemvault vault init` generates the identity, seals it, writes the recipient and creates the directory. The passphrase must have at least 12 characters. By hand with the age tools:
+- `tandemvault vault init` generates the identity, seals it, writes the recipient and creates the directory. The passphrase must have at least 12 characters. By hand with the age tools (1.3 or later; `-pq=false` makes the X25519 key this format needs):
 
   ```bash
-  age-keygen 2>/dev/null | tee >(age-keygen -y > sealed.recipient) | age -p -a > sealed-identity.age
+  age-keygen -pq=false 2>/dev/null | tee >(age-keygen -y > sealed.recipient) | age -p -a > sealed-identity.age
   mkdir -m 700 sealed
   ```
 
