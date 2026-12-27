@@ -9,6 +9,13 @@ All notable changes to this project are documented here. The format follows
 ### Changed
 
 - The Go module path is `github.com/frederikberg/tandemvault`; repository links in the docs and package metadata follow the new owner.
+- Built with age 1.4.0. Existing vaults and keys work as before.
+- The manual setup of a sealed vault in the docs asks `age-keygen` for an X25519 key, which age 1.4 no longer makes by default.
+
+### Security
+
+- Built with Go 1.27.5, which fixes denial-of-service issues in the standard library's JSON and HTTP code (GO-2026-6859, GO-2026-7038, GO-2026-7052).
+- `golang.org/x/crypto` 0.59.0. Its SSH fixes (GO-2026-6354, GO-2026-6355) concern code tandemvault does not use.
 
 ## [0.2.0] - 2026-10-28
 

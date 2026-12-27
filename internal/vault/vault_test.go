@@ -287,6 +287,7 @@ func TestOpenUnknown(t *testing.T) {
 
 func TestAgeDirReadsAgeKeygenStyleIdentity(t *testing.T) {
 	a := newAgeDir(t, nil)
+	//lint:ignore SA1019 the age-dir format holds X25519 keys
 	id, _ := age.GenerateX25519Identity()
 	keygen := "# created: 2026-01-01T00:00:00Z\n# public key: " + id.Recipient().String() + "\n" + id.String() + "\n"
 	sr, _ := age.NewScryptRecipient(pass)
