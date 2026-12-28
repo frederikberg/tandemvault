@@ -39,11 +39,6 @@
       "matchUpdateTypes": ["major"],
       "automerge": false,
       "minimumReleaseAge": "30 days"
-    },
-    {
-      "description": "1Password SDK: whether an edited item keeps its passkey shows only on a real account, so an update waits for that test (edit an item that has a passkey, then sign in with it)",
-      "matchPackageNames": ["github.com/1password/onepassword-sdk-go"],
-      "dependencyDashboardApproval": true
     }
   ]
 }
