@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-28
+
+### Changed
+
+- Built with 1Password Go SDK 0.5.0. Reading and writing items works as before.
+
 ## [0.2.1] - 2026-12-27
 
 ### Changed
@@ -48,7 +54,8 @@ All notable changes to this project are documented here. The format follows
 - One-time password secrets compared by secret and parameters across raw base32 and `otpauth://` forms.
 - Release packages for linux amd64 and arm64 (`.deb`, `.rpm`, Arch, tarball) with checksums and build provenance attestations.
 
-[Unreleased]: https://github.com/frederikberg/tandemvault/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/frederikberg/tandemvault/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/frederikberg/tandemvault/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/frederikberg/tandemvault/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/frederikberg/tandemvault/compare/v0.1.1...v0.2.0
 [0.1.1]: https://github.com/frederikberg/tandemvault/compare/v0.1.0...v0.1.1
